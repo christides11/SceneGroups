@@ -1,0 +1,12 @@
+{
+	"name": "com.christides.scenegroups",
+	"version": "1.0.0",
+	"displayName": "Scene Groups",
+	"description": "Add scene groups for easy multi-scene switching.",
+	"unity": "6000.3",
+	"author": {
+		"name": "ChrisTides",
+		"url": ""
+	},
+	"license": "MIT"
+}
